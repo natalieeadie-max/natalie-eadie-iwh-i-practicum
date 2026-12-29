@@ -56,3 +56,19 @@ input[type="submit"] {
     padding: .375rem 1rem;
     margin-top: 10px;
 }
+.table-wrapper {
+    margin: 1rem;
+}
+
+table {
+    margin-top: 1rem;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 960px;
+}
+
+th, td {
+    text-align: left;
+    padding: .5rem .75rem;
+    border-bottom: solid 1px lightgrey;
+}
